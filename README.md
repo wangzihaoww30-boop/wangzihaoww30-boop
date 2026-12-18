@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I’m even 👋
 
-<!--
-**wangzihaoww30-boop/wangzihaoww30-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+欢迎来到我的 GitHub。
 
-Here are some ideas to get you started:
+## 我正在学习
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🐍 Python 编程
+- 📱 用手机学习编程和开发
+- 🔐 网络安全基础
+- 🤖 AI 工具与自动化
+
+## 我感兴趣的方向
+
+- 📈 加密货币与股票市场
+- 🎵 手机音乐制作
+- 📷 真实随手拍风格的图片
+- 🛠️ 把想法做成能用的小工具
+
+## 我的交易座右铭
+
+> 交易诀窍就是，你坐在那里，看着各种机会来来去去，只专心等你想要的那个最佳击球位置。别人可能会说：“挥棒啊，笨蛋！”不要管他们。
+
+## 当前目标
+
+- [ ] 用手机学会 Python
+- [ ] 完成第一个自己的编程项目
+- [ ] 存下 1 万
+- [ ] 建立稳定的交易纪律
+
+慢慢来，一步一步把想法变成作品。
